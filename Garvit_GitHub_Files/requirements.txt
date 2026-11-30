@@ -1,0 +1,8 @@
+numpy
+pillow
+requests
+gdown
+opencv-python-headless
+torch
+torchvision
+lpips

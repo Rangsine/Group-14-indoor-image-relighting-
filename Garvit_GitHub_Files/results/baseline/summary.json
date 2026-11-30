@@ -1,0 +1,34 @@
+{
+  "status": "measured",
+  "n_scenes": 30,
+  "max_side": 0,
+  "device": "cuda",
+  "platform": "Windows-11-10.0.26320-SP0",
+  "torch": "2.14.0+cu126",
+  "checkpoint_sha256": "56684590de2547b130ebf4ab49f1ae5e54467f1fc1110842afcc6d3ce9d05d06",
+  "parameter_count": 2416689,
+  "lighting": "dir_0 to dir_17",
+  "metrics": {
+    "input_unchanged": {
+      "height": 992.0,
+      "width": 1472.0,
+      "psnr": 16.406427613073536,
+      "ssim": 0.8015261650370035,
+      "rmse": 0.1566977499877444,
+      "valid_psnr": 16.10487150199999,
+      "gradient_mae": 0.023475363198667765,
+      "seconds": 0.0
+    },
+    "IAN": {
+      "height": 992.0,
+      "width": 1472.0,
+      "psnr": 19.670351312365842,
+      "ssim": 0.8474343665378957,
+      "rmse": 0.10822147180177707,
+      "valid_psnr": 19.368795201292297,
+      "gradient_mae": 0.01856604538237055,
+      "seconds": 0.16499015666669645
+    }
+  },
+  "protocol": "Probe masking and border crop follow upstream MIT loader. Optional resize changes benchmark setting. PSNR/SSIM include blacked probes as upstream; valid_psnr excludes probes. Output clipped and rounded to uint8 for PSNR/SSIM. RGB SSIM uses 11x11 Gaussian sigma=1.5."
+}
